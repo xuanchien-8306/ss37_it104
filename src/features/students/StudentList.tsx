@@ -5,7 +5,7 @@ import StudentItem from './StudentItem';
 interface Props {
   students: Student[];
   onEdit: (s: Student) => void;
-  onDelete: (id: string) => void;
+  onDelete: (id: number) => void;
 }
 
 const StudentList: React.FC<Props> = ({ students, onEdit, onDelete }) => {

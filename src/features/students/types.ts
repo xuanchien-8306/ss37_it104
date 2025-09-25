@@ -1,5 +1,5 @@
 export interface Student {
-  id: string;
+  id: number;
   name: string;
   age: number;
   grade: string; // ex: "10A1"

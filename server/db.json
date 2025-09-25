@@ -1,0 +1,34 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Nguyen Van An",
+      "age": 20,
+      "grade": "A"
+    },
+    {
+      "id": 2,
+      "name": "Tran Thi Binh",
+      "age": 19,
+      "grade": "B"
+    },
+    {
+      "id": 3,
+      "name": "Le Van Cuong",
+      "age": 21,
+      "grade": "C"
+    },
+    {
+      "id": 4,
+      "name": "Pham Thi Dao",
+      "age": 22,
+      "grade": "A"
+    },
+    {
+      "id": 5,
+      "name": "Hoang Van Em",
+      "age": 20,
+      "grade": "B"
+    }
+  ]
+}

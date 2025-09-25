@@ -14,7 +14,7 @@ interface Props {
   open: boolean;
   initial?: Partial<Student>;
   onClose: () => void;
-  onSubmit: (data: { id?: string; name: string; age: number; grade: string }) => void;
+  onSubmit: (data: { id?: number; name: string; age: number; grade: string }) => void;
 }
 
 const StudentForm: React.FC<Props> = ({ open, initial = {}, onClose, onSubmit }) => {
